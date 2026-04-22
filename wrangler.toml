@@ -1,0 +1,8 @@
+name = "mcp-pinterest-worker"
+main = "src/index.js"
+compatibility_date = "2024-04-01"
+
+[[d1_databases]]
+binding = "DB" # Nama variabel di dalam kode
+database_name = "mcp_db"
+database_id = "7eb5a53c-6aa5-418d-83b8-bd1b61a08500"
